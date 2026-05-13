@@ -1,0 +1,37 @@
+{
+  "name": "create-caleb",
+  "version": "2.0.3",
+  "description": "AI-powered fullstack app generator for Express, MySQL, React, and Tailwind CSS v4 with Groq, Gemini, and OpenRouter fallbacks",
+  "type": "module",
+  "bin": {
+    "create-caleb": "./bin/create-caleb.js"
+  },
+  "files": [
+    "bin",
+    "template",
+    "README.md"
+  ],
+  "scripts": {
+    "start": "node ./bin/create-caleb.js --help"
+  },
+  "keywords": [
+    "create",
+    "scaffold",
+    "groq",
+    "express",
+    "mysql",
+    "react",
+    "tailwindcss",
+    "tailwindcss-v4",
+    "session-auth"
+  ],
+  "author": "Caleb",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "groq-sdk": "^0.30.0",
+    "prettier": "^3.6.2"
+  }
+}
